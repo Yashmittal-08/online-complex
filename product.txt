@@ -1,0 +1,4 @@
+Product Name: Iphone
+Product ID: P101
+Quantity: 10
+Price: 75000
